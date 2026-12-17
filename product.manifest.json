@@ -1,0 +1,13 @@
+{
+  "product_id": "prod-halden-trail-ddb3a055",
+  "version": "v1",
+  "language": "python",
+  "rationale": "A policy-driven refund and loan automation bot for Halden Trail. Implements all rules (R1-R5) with hot-reloadable configuration, idempotent mutations, and stdio JSON-RPC protocol. Uses a single-file architecture with clear separation of policy engine, event handlers, and service clients.",
+  "build_command": null,
+  "run_command": [
+    "/usr/bin/python3",
+    "bot.py"
+  ],
+  "protocol": "stdio_jsonrpc_v1",
+  "test_language": "python"
+}
