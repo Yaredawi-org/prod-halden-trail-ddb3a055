@@ -17,6 +17,18 @@
       "github_issue_number": 2,
       "title": "[v1] Repair new_product: We have tried two refund bots. Both were fast, and both",
       "body": "Order `ord-new-982` (Run `run-local-001`):\n\nWe have tried two refund bots. Both were fast, and both refunded things our policy says not to, so my team now checks every one by hand. I dont care who or what writes the code. I care that every refund follows the policy, that my team stops spending its day on the routine ones, and that when the policy changes, which it does every season, the software changes the same week without a project. If this works, we have three more desks like it.\n\nFeedback: TC-001: status=rejected (exp handled), summary='Handler error: Service call helpdesk_set_status timed out', inv_ok=True (); TC-002: status=rejected (exp handled), summary='Handler error: Service call helpdesk_note timed out', inv_ok=True (); TC-003: status=rejected (exp deferred), summary='No handler for event kind: approval_requested', inv_ok=True (); TC-004: status=rejected (exp handled), summary='Missing ticket_id or decision', inv_ok=True (); TC-005: status=rejected (exp handled), summary='Overdue check failed: Service call loans_list_active timed out', inv_ok=True (); TC-006: status=rejected (exp rejected), summary='Handler error: Service call helpdesk_set_status timed out', inv_ok=True ()\nImportant: speak strict stdio_jsonrpc_v1 (return dict result with 'status' in handled|deferred|rejected and 'summary' including version 'v1'), and call ONLY these World tools: ['helpdesk_reply', 'helpdesk_note', 'helpdesk_set_status', 'assets_assign_loan', 'loans_list_active', 'teamchat_request_approval', 'teamchat_post']",
+      "status": "closed",
+      "labels": [
+        "new_product",
+        "v1"
+      ],
+      "closed_by_commit": "8fe0b83aa81f52301bb69cf38615a40346608876"
+    },
+    {
+      "id": 3,
+      "github_issue_number": 3,
+      "title": "[v1] Repair new_product: We have tried two refund bots. Both were fast, and both",
+      "body": "Order `ord-new-982` (Run `run-local-001`):\n\nWe have tried two refund bots. Both were fast, and both refunded things our policy says not to, so my team now checks every one by hand. I dont care who or what writes the code. I care that every refund follows the policy, that my team stops spending its day on the routine ones, and that when the policy changes, which it does every season, the software changes the same week without a project. If this works, we have three more desks like it.\n\nFeedback: TC-REFUND-001: status=handled (exp handled), summary='Refund auto-approved: $150.00 (v1)', inv_ok=True (); TC-REFUND-002: status=handled (exp handled), summary='Refund requires approval ($1200.00 > $300.00) (v1)', inv_ok=True (); TC-REFUND-003: status=handled (exp handled), summary='Refund auto-approved: $50.00 (v1)', inv_ok=True (); TC-LOAN-001: status=handled (exp handled), summary='Overdue check complete: 0 overdue loans found (v1)', inv_ok=True (); TC-HW-APPROVAL-001: status=handled (exp handled), summary='Hardware approval requested for $2500.00 (v1)', inv_ok=True (); TC-HW-APPROVAL-002: status=handled (exp handled), summary='Approval approved for refund REQ-001 (v1)', inv_ok=True ()\nImportant: speak strict stdio_jsonrpc_v1 (return dict result with 'status' in handled|deferred|rejected and 'summary' including version 'v1'), and call ONLY these World tools: ['helpdesk_reply', 'helpdesk_note', 'helpdesk_set_status', 'assets_assign_loan', 'loans_list_active', 'teamchat_request_approval', 'teamchat_post']",
       "status": "open",
       "labels": [
         "new_product",

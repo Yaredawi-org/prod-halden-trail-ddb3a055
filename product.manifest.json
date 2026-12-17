@@ -2,12 +2,12 @@
   "product_id": "prod-halden-trail-ddb3a055",
   "version": "v1",
   "language": "python",
-  "rationale": "Refund and loan automation bot for Halden Trail. Implements policy enforcement, hardware approval workflows, equipment loan tracking with daily overdue checks, and idempotent mutations. Uses stdio JSON-RPC for event handling with world tool calls.",
+  "rationale": "Refund and loan automation bot enforcing policy rules with idempotent mutations, approval workflows, and daily overdue checks. Implements all 5 rules: refund policy enforcement, hardware approval, loan duration limits, idempotent mutations, and policy reload capability.",
   "build_command": null,
   "run_command": [
     "/usr/bin/python3",
-    "-m",
-    "bot"
+    "-u",
+    "main.py"
   ],
   "protocol": "stdio_jsonrpc_v1",
   "test_language": "python"
